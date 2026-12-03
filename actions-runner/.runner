@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 21,
+  "agentName": "docker-lab-runner",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus13.actions.githubusercontent.com/jpfyOFxciGrfa8Wjsq2ckAFzLv52Eyhm9twV5lPzc2qLKZzZMb/",
+  "gitHubUrl": "https://github.com/IDGS-803-23001491/Tienda-Docker",
+  "workFolder": "_work",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}
