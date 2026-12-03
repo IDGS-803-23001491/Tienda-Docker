@@ -3,9 +3,9 @@ kind: Service
 metadata: 
   name: tienda-service 
 spec: 
+  type: ClusterIP 
   selector: 
     app: tienda-api 
   ports: 
     - port: 8000 
-targetPort: 8000 
-type: ClusterIP 
+      targetPort: 8000
